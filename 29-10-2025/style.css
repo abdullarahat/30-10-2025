@@ -1,0 +1,23 @@
+.navbar .navbar-nav .nav-item .nav-link{
+    font-size: 25px;
+    color: crimson;
+    padding: 0 20px;
+}
+
+
+.navbar .navbar-nav .nav-item .nav-link:hover{
+    background-color: chartreuse;
+    color: rgb(238, 0, 247);
+
+}
+
+.banner{
+    padding-top: 25%;
+}
+
+
+.c1{
+    
+    font-size: 20px;
+    text-align: justify;
+}
